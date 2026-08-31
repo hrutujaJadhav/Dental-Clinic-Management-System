@@ -1,0 +1,46 @@
+/* Navbar.css */
+.navbar {
+  transition: all 0.3s ease-in-out;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffd700 !important;
+  transition: 0.3s;
+}
+
+.brand:hover {
+  color: #ffcc00 !important;
+}
+
+.nav-link {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ddd !important;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #ffd700 !important;
+}
+
+.active-link {
+  color: #ffd700 !important;
+  font-weight: bold;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 2px;
+}
+
+.profile-icon {
+  color: #ddd !important;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  transition: color 0.3s ease-in-out;
+}
+
+.profile-icon:hover {
+  color: #ffd700 !important;
+}

@@ -1,0 +1,11 @@
+/* BookingSlots.css */
+.react-calendar {
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+  }
+  .react-calendar__tile--active {
+    background: #007bff !important;
+    color: white !important;
+  }
